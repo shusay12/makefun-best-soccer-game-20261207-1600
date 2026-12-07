@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbour Lights — Tidebreakers vs Ember Rovers</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0c1f12;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: auto;
+    cursor: crosshair;
+  }
+  #note {
+    color: #9db8a4;
+    font-size: 12px;
+    text-align: center;
+    padding: 6px 0 0;
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="note">Harbour Lights — a five-a-side soccer game. First to 3 goals, or the best of 3:00, takes the match.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
